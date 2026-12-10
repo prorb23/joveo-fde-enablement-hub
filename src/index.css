@@ -26,4 +26,68 @@
   ::-webkit-scrollbar-thumb:hover {
     background: #a3a3a3;
   }
+
+  /* Vercel Geist Dark Mode overrides */
+  html.dark body {
+    background-color: #000000;
+    color: #ededed;
+  }
+  html.dark ::-webkit-scrollbar-track {
+    background: #000000;
+  }
+  html.dark ::-webkit-scrollbar-thumb {
+    background: #262626;
+  }
+  html.dark ::-webkit-scrollbar-thumb:hover {
+    background: #404040;
+  }
+}
+
+/* Semantic Geist dark-mode surface & ink mapping */
+html.dark .bg-\[\#FAFAFA\] {
+  background-color: #000000 !important;
+}
+html.dark .bg-white,
+html.dark .bg-white\/90 {
+  background-color: #0a0a0a !important;
+}
+html.dark .bg-\[\#F2F2F2\] {
+  background-color: #141414 !important;
+}
+html.dark .bg-\[\#171717\] {
+  background-color: #ededed !important;
+  color: #0a0a0a !important;
+}
+html.dark .border-\[\#EAEAEA\] {
+  border-color: #262626 !important;
+}
+html.dark .border-\[\#171717\] {
+  border-color: #ededed !important;
+}
+html.dark .text-\[\#171717\] {
+  color: #ededed !important;
+}
+html.dark .bg-\[\#171717\].text-white,
+html.dark .bg-\[\#171717\] .text-white {
+  color: #0a0a0a !important;
+}
+html.dark .text-\[\#666666\],
+html.dark .text-\[\#4D4D4D\],
+html.dark .text-\[\#888888\] {
+  color: #a1a1a1 !important;
+}
+html.dark .hover\:border-\[\#D4D4D4\]:hover {
+  border-color: #404040 !important;
+}
+html.dark .hover\:border-\[\#171717\]:hover {
+  border-color: #ededed !important;
+}
+html.dark .hover\:bg-white:hover {
+  background-color: #141414 !important;
+}
+html.dark .hover\:bg-\[\#333333\]:hover {
+  background-color: #d4d4d4 !important;
+}
+html.dark .hover\:text-\[\#171717\]:hover {
+  color: #ffffff !important;
 }

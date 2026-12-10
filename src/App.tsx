@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ActiveTab, HeaderBar } from './components/HeaderBar';
 import { PublisherTab } from './components/PublisherTab';
 import { SprintTelemetryTab } from './components/SprintTelemetryTab';
@@ -15,6 +15,22 @@ export function App() {
   const [dashboards, setDashboards] = useState<PublishedDashboard[]>(
     INITIAL_PUBLISHED_DASHBOARDS,
   );
+  const [theme, setTheme] = useState<'light' | 'dark'>(() => {
+    if (typeof window !== 'undefined') {
+      const saved = window.localStorage.getItem('joveo-fde-theme');
+      if (saved === 'dark' || saved === 'light') return saved;
+    }
+    return 'light';
+  });
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', theme === 'dark');
+    window.localStorage.setItem('joveo-fde-theme', theme);
+  }, [theme]);
+
+  const handleToggleTheme = () => {
+    setTheme((prev) => (prev === 'light' ? 'dark' : 'light'));
+  };
 
   const handleJumpToConnect = () => {
     const el = document.getElementById('connect-socials');
@@ -67,6 +83,8 @@ export function App() {
         activeTab={activeTab}
         onSelectTab={setActiveTab}
         onJumpToConnect={handleJumpToConnect}
+        theme={theme}
+        onToggleTheme={handleToggleTheme}
       />
 
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
