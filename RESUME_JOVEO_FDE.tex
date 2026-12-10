@@ -1,0 +1,124 @@
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.99\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \scshape Ronit Bhattacharjee} \\ \vspace{3pt}
+    \small Bankura, West Bengal, India $|$ +91 8391005422 $|$ \href{mailto:bronit381@gmail.com}{bronit381@gmail.com} \\
+    \href{https://github.com/prorb23}{github.com/prorb23} $|$ \href{https://www.linkedin.com/in/ronit-bhattacharjee-305892270/}{linkedin.com/in/ronit-bhattacharjee-305892270} $|$ \href{https://prorb23.github.io/joveo-fde-enablement-hub/}{Live FDE Showcase}
+\end{center}
+
+\vspace{-6pt}
+\section{Summary}
+\small{B.Tech Computer Science graduate (2026) and high-agency builder specializing in \textbf{LLM workflows, multi-agent orchestration, Python (FastAPI), TypeScript (React), and Core Java}. Proven ability to prototype and ship production-ready internal and client-facing AI tools end-to-end—including automated evals, token-cost routing, CI/CD, and plain-English launch storytelling.}
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.0in, label={}]
+    \small{\item{
+     \textbf{AI \& LLM Engineering}{: Prompt \& Context Engineering, Structured JSON Outputs, LLM Evals \& Hallucination Guards, Multi-Agent Orchestration, Token-Budget \& Model Routing, Generative AI} \\
+     \textbf{Full-Stack \& Backend}{: Python, FastAPI, TypeScript, React, Next.js, Core Java, Spring Boot, REST APIs, SQL / MySQL} \\
+     \textbf{Security, QA \& Infra}{: Git, GitHub Actions CI/CD, Vitest, Docker, RBAC, JWT Authentication, PII Redaction (DPDP Act 2023)}
+    }}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Project Intern – Infosys Springboard (Remote)}{Sep 2025 – Nov 2025}
+    {Java Backend Development}{Java, Spring Boot, JWT, MySQL}
+    \resumeItemListStart
+      \resumeItem{Shipped a multi-role service marketplace backend using \textbf{Java, Spring Boot, Spring Security, JWT, and MySQL} with layered Controller-Service-Repository architecture.}
+      \resumeItem{Built secure REST APIs for Customer, Provider, and Admin workflows with role-based access control (RBAC), DTO validation, and scheduling conflict prevention.}
+      \resumeItem{Leveraged AI-assisted development workflows for rapid debugging, unit testing, and technical documentation.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Flagship AI \& Forward-Deployed Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Joveo AI CoE — FDE Publish \& Enablement Hub} $|$ \emph{TypeScript, React, Tailwind, Vitest, CI/CD}}{\href{https://prorb23.github.io/joveo-fde-enablement-hub/}{Live Demo}}
+    \resumeItemListStart
+      \resumeItem{Built a \textbf{one-link client dashboard publisher} with token-gated access control, semantic version history, and live view-tracking analytics.}
+      \resumeItem{Engineered an \textbf{ATS XML/JSON Feed Validator \& Slot Rotator} (Workday/Greenhouse/iCIMS), a \textbf{Tandem MCP Slack Skill} compiler, and an \textbf{LLM Eval \& Hallucination Guard} backed by \textbf{18 Vitest unit tests} and GitHub Pages CI/CD.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{48-Hour Multi-Agent Startup Sprint \& Content Pipeline} $|$ \emph{Multi-Subagent Routing, React, TS, SEO}}{\href{https://github.com/prorb23}{GitHub}}
+    \resumeItemListStart
+      \resumeItem{Orchestrated multi-model subagents across \texttt{flash\_lite}, \texttt{flash}, and \texttt{pro} tiers to scrape, analyze, test, and deploy \textbf{19 domain-specific interactive prototypes} with tailored outreach in 1 day using only \textbf{81\% of daily token quota}.}
+      \resumeItem{Built an AI research, carousel, caption, and SEO engine driving \textbf{942+ combined impressions in 48 hours} (LinkedIn + Instagram).}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{AI-Powered Facial Recognition Attendance System} $|$ \emph{Python, FastAPI, React, Computer Vision}}{2026}
+    \resumeItemListStart
+      \resumeItem{Built an end-to-end real-time attendance application pairing a \textbf{Python FastAPI} inference backend with a \textbf{React} interface, authored with a full PRD covering edge cases and data flow.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{CampusConnect — Campus Recruitment Backend} $|$ \emph{Java, Spring Boot, JWT, MySQL}}{2026}
+    \resumeItemListStart
+      \resumeItem{Built recruitment workflows for Student, Recruiter, and Admin roles with stateless JWT auth, job/application modules, and duplicate prevention.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Education \& Certifications}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Bengal College of Engineering and Technology (MAKAUT), West Bengal}{Sep 2022 – Aug 2026}
+    {B.Tech in Computer Science and Engineering — CGPA: 8.14}{Higher Secondary: 90\% $|$ Secondary: 84\%}
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+\begin{itemize}[leftmargin=0.0in, label={}]
+  \small{\item{\textbf{Certifications:} Generative AI Learning Path (Google Cloud) • Generative AI Fundamentals (Databricks) • AI Fundamentals (IBM) • Python \& SQL (Kaggle) • Java Tech Stack (Infosys Springboard)}}
+\end{itemize}
+
+\end{document}

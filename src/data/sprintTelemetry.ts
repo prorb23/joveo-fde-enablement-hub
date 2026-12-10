@@ -23,8 +23,8 @@ export const SOCIAL_LINKS: SocialLink[] = [
   {
     id: 'linkedin',
     label: 'LinkedIn',
-    handle: 'in/ronit-bhattacharjee',
-    url: 'https://www.linkedin.com/search/results/all/?keywords=Ronit%20Bhattacharjee',
+    handle: 'in/ronit-bhattacharjee-305892270',
+    url: 'https://www.linkedin.com/in/ronit-bhattacharjee-305892270/',
     note: 'Carousel engine + technical build breakdowns',
   },
   {
