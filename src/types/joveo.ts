@@ -117,7 +117,7 @@ export interface EvalResult {
 }
 
 export interface SocialLink {
-  id: 'linkedin' | 'instagram' | 'github' | 'twitter' | 'email';
+  id: 'linkedin' | 'instagram' | 'github' | 'email';
   label: string;
   handle: string;
   url: string;

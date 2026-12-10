@@ -7,7 +7,6 @@ import {
   Instagram,
   Linkedin,
   Mail,
-  Twitter,
 } from 'lucide-react';
 import { AUTHOR_PROFILE, SOCIAL_LINKS } from '../data/sprintTelemetry';
 
@@ -15,7 +14,6 @@ const ICON_MAP = {
   linkedin: Linkedin,
   instagram: Instagram,
   github: Github,
-  twitter: Twitter,
   email: Mail,
 };
 
@@ -58,7 +56,7 @@ export function ConnectSocialsBar() {
         </button>
       </div>
 
-      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {SOCIAL_LINKS.map((link) => {
           const Icon = ICON_MAP[link.id];
           return (

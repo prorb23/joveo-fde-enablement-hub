@@ -30,8 +30,8 @@ export const SOCIAL_LINKS: SocialLink[] = [
   {
     id: 'instagram',
     label: 'Instagram',
-    handle: '@ronit.builds',
-    url: 'https://www.instagram.com/',
+    handle: '@rbslayertech_updates',
+    url: 'https://www.instagram.com/rbslayertech_updates/',
     note: 'Visual AI carousels & 48h sprint reels (900+ combined impressions)',
   },
   {
@@ -40,13 +40,6 @@ export const SOCIAL_LINKS: SocialLink[] = [
     handle: 'github.com/prorb23',
     url: 'https://github.com/prorb23',
     note: '19+ deployed Vite/React/TS/Vitest startup prototypes',
-  },
-  {
-    id: 'twitter',
-    label: 'X (Twitter)',
-    handle: '@ronit_fde',
-    url: 'https://x.com/',
-    note: 'Where I spotted Joveo’s AI Enablement Fellow posting',
   },
   {
     id: 'email',
