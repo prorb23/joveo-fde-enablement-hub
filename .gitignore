@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+tagmango-cohort-pulse/
+stockedge-screener-copilot/
+superprocure-freight-simulator/
+videonetics-alert-triage/
+appseconnect-schema-mapper/
+nowpurchase-melt-optimizer/
