@@ -1,6 +1,21 @@
-import { Layers, Sparkles, Activity, TrendingUp, ShieldCheck, Send } from 'lucide-react';
+import {
+  Layers,
+  Sparkles,
+  Activity,
+  TrendingUp,
+  ShieldCheck,
+  Send,
+  Database,
+  Bot,
+} from 'lucide-react';
 
-export type ActiveTab = 'publisher' | 'telemetry' | 'recruiting' | 'evals';
+export type ActiveTab =
+  | 'publisher'
+  | 'telemetry'
+  | 'recruiting'
+  | 'ats'
+  | 'mcp'
+  | 'evals';
 
 interface HeaderBarProps {
   activeTab: ActiveTab;
@@ -12,6 +27,8 @@ const TABS: { id: ActiveTab; label: string; badge: string; icon: typeof Layers }
   { id: 'publisher', label: 'One-Link Publisher', badge: 'JD Example', icon: Layers },
   { id: 'telemetry', label: '48h Sprint & 81% Quota', badge: '942 Impr.', icon: Activity },
   { id: 'recruiting', label: 'Click-to-Hire Optimizer', badge: 'Joveo Core', icon: TrendingUp },
+  { id: 'ats', label: 'ATS Feed & Slots', badge: 'Workday/XML', icon: Database },
+  { id: 'mcp', label: 'Tandem MCP Skill', badge: 'AI CoE', icon: Bot },
   { id: 'evals', label: 'Eval & Regression Guard', badge: 'LLM QA', icon: ShieldCheck },
 ];
 
@@ -33,7 +50,7 @@ export function HeaderBar({ activeTab, onSelectTab, onJumpToConnect }: HeaderBar
               </span>
             </div>
             <p className="text-xs text-slate-400">
-              AI Enablement Fellow (Forward Deployed Engineer) Showcase • Built by Ronit Bhattacharjee
+              AI Enablement Fellow (Forward Deployed Engineer) • Tandem + MOJO AI Showcase
             </p>
           </div>
         </div>
@@ -43,7 +60,7 @@ export function HeaderBar({ activeTab, onSelectTab, onJumpToConnect }: HeaderBar
           className="inline-flex items-center gap-2 rounded-lg border border-indigo-500/40 bg-indigo-500/15 px-3.5 py-2 text-xs font-semibold text-indigo-200 transition hover:bg-indigo-500/25"
         >
           <Send className="h-3.5 w-3.5" />
-          Connect & Socials
+          Connect &amp; Socials
         </button>
       </div>
 

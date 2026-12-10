@@ -3,6 +3,8 @@ import { ActiveTab, HeaderBar } from './components/HeaderBar';
 import { PublisherTab } from './components/PublisherTab';
 import { SprintTelemetryTab } from './components/SprintTelemetryTab';
 import { RecruitingTab } from './components/RecruitingTab';
+import { AtsFeedTab } from './components/AtsFeedTab';
+import { McpConnectorTab } from './components/McpConnectorTab';
 import { EvalGuardTab } from './components/EvalGuardTab';
 import { ConnectSocialsBar } from './components/ConnectSocialsBar';
 import { INITIAL_PUBLISHED_DASHBOARDS } from './data/sprintTelemetry';
@@ -19,6 +21,46 @@ export function App() {
     el?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  const handlePublishMcpReport = (title: string, slug: string, summary: string) => {
+    const token = `mcp_${Math.random().toString(16).slice(2, 6)}`;
+    const newDash: PublishedDashboard = {
+      id: `pub-${Date.now()}`,
+      slug,
+      startupName: 'Joveo Tandem MCP',
+      title,
+      domain: 'AI CoE Automation',
+      shareUrl: `https://prorb23.github.io/${slug}/?token=${token}`,
+      accessLevel: 'client-token',
+      accessToken: token,
+      activeVersion: 'v1.0.0',
+      totalViews: 1,
+      uniqueViewers: 1,
+      avgDwellSec: 180,
+      status: 'live',
+      versions: [
+        {
+          version: 'v1.0.0',
+          timestamp: 'Just now',
+          author: 'Tandem MCP Skill',
+          changelog: summary,
+          testsPassed: 18,
+          bundleSizeKb: 142,
+        },
+      ],
+      viewEvents: [
+        {
+          id: `ve-mcp-${Date.now()}`,
+          viewerLabel: 'Slack /mcp-runner',
+          role: 'Internal AI CoE',
+          durationSec: 180,
+          timestamp: 'Just now',
+        },
+      ],
+    };
+    setDashboards((prev) => [newDash, ...prev]);
+    setActiveTab('publisher');
+  };
+
   return (
     <div className="min-h-screen bg-[#070B14] text-slate-100">
       <HeaderBar
@@ -33,6 +75,10 @@ export function App() {
         )}
         {activeTab === 'telemetry' && <SprintTelemetryTab />}
         {activeTab === 'recruiting' && <RecruitingTab />}
+        {activeTab === 'ats' && <AtsFeedTab />}
+        {activeTab === 'mcp' && (
+          <McpConnectorTab onPublishReport={handlePublishMcpReport} />
+        )}
         {activeTab === 'evals' && <EvalGuardTab />}
 
         <ConnectSocialsBar />
